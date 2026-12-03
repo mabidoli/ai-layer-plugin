@@ -1,0 +1,7 @@
+{
+  "name": "ai-layer",
+  "version": "0.1.0",
+  "description": "The plan, implement, validate loop as skills, with review, issue-fixing, rules, worktree and skill-authoring skills, three subagents, and a secrets guard hook.",
+  "author": { "name": "Private install" },
+  "license": "LicenseRef-Dynamous-Proprietary"
+}

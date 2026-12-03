@@ -1,0 +1,14 @@
+{
+  "name": "ai-layer-private",
+  "owner": { "name": "Private install" },
+  "metadata": {
+    "description": "Private marketplace for the ai-layer plugin. Derived from licensed course material: do not publish or share."
+  },
+  "plugins": [
+    {
+      "name": "ai-layer",
+      "source": "./plugins/ai-layer",
+      "description": "The plan, implement, validate loop as skills, with review, issue-fixing, rules, worktree and skill-authoring skills, three subagents, and a secrets guard hook."
+    }
+  ]
+}
