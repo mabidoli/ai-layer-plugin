@@ -10,14 +10,15 @@ private and install it only on your own machines.
 
 Prerequisites: Claude Code, `git`, and `uv` (the hook runs through `uv`; without it the guard does nothing).
 
-From a private git remote:
+From the private GitHub repo (the machine must be signed in to GitHub with access to it: `gh auth login`, or an
+SSH key on the account):
 
 ```bash
-claude plugin marketplace add <git-url-of-this-repo>
+claude plugin marketplace add mabidoli/ai-layer-plugin
 claude plugin install ai-layer@ai-layer-private
 ```
 
-From a local copy (cloned, or synced to the machine):
+No clone is needed; Claude Code fetches the repo itself. From a local copy instead:
 
 ```bash
 claude plugin marketplace add /path/to/ai-layer-plugin
